@@ -41,6 +41,7 @@ sudo dnf install -y nodejs yarn # CentOS 8
 cd /var/www/pterodactyl
 npm i -g yarn
 yarn install
+yarn add strip-ansi
 ```
 
 ## Compile for production
