@@ -8,7 +8,7 @@ wget https://raw.githubusercontent.com/pterodactyl/panel/develop/.eslintignore
 wget https://raw.githubusercontent.com/pterodactyl/panel/develop/.eslintrc.yml
 ```
 
-Once you have done this, you need to upload the contents of the **Resource-Files** folder to your **pterodactyl** folder (_according to the name you have given it_).
+Once you have done this, you need to upload the contents of the folder to your **pterodactyl** folder (_according to the name you have given it_).
 
 # Installing the code
 
