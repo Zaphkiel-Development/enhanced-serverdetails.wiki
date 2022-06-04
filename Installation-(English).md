@@ -12,6 +12,7 @@ Once you have done this, you need to upload the contents of the folder to your *
 
 # Installing the code
 
+## Pterodactyl 1.7.X and under
 1. In `routes/api-client.php` under :
 ```php
 Route::post('/power', 'Servers\PowerController@index');
@@ -19,6 +20,15 @@ Route::post('/power', 'Servers\PowerController@index');
 add :
 ```php
 Route::post('/sendlogs', 'Servers\HastebinController@sendToHastebin');
+```
+## Pterodactyl 1.8.X and higher
+1. In `routes/api-client.php` under :
+```php
+Route::post('/power', [Client\Servers\PowerController::class, 'index']);
+```
+add :
+```php
+Route::post('/sendlogs', [Client\Servers\HastebinController::class, 'sendToHastebin']);
 ```
 
 # Post-installation steps
