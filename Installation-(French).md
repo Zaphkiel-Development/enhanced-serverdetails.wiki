@@ -12,13 +12,23 @@ Une fois que vous avez fait cela, vous devez mettre en ligne le contenu dans vot
 
 # Installer le code
 
+## Pterodactyl 1.7.X et inférieur
 1. Dans `routes/api-client.php` sous :
 ```php
 Route::post('/power', 'Servers\PowerController@index');
 ```
-ajouter :
+ajoutez :
 ```php
 Route::post('/sendlogs', 'Servers\HastebinController@sendToHastebin');
+```
+## Pterodactyl 1.8.X et supérieur
+1. Dans `routes/api-client.php` sous :
+```php
+Route::post('/power', [Client\Servers\PowerController::class, 'index']);
+```
+ajoutez :
+```php
+Route::post('/sendlogs', [Client\Servers\HastebinController::class, 'sendToHastebin']);
 ```
 
 # Étapes de la post-installation
