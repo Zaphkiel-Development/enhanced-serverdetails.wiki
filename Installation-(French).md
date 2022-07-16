@@ -1,27 +1,8 @@
 # Étapes de pré-installation
 
-Avant de commencer l'installation, ajoutez la configuration eslint à votre pterodactyl
-
-```bash
-cd /var/www/pterodactyl
-wget https://raw.githubusercontent.com/pterodactyl/panel/develop/.eslintignore
-wget https://raw.githubusercontent.com/pterodactyl/panel/develop/.eslintrc.yml
-```
-
 Une fois que vous avez fait cela, vous devez mettre en ligne le contenu dans votre dossier **pterodactyl** (_selon le nom que vous lui avez donné_).
 
 # Installer le code
-
-## Pterodactyl 1.7.X et inférieur
-1. Dans `routes/api-client.php` sous :
-```php
-Route::post('/power', 'Servers\PowerController@index');
-```
-ajoutez :
-```php
-Route::post('/sendlogs', 'Servers\HastebinController@sendToHastebin');
-```
-## Pterodactyl 1.8.X et supérieur
 1. Dans `routes/api-client.php` sous :
 ```php
 Route::post('/power', [Client\Servers\PowerController::class, 'index']);
