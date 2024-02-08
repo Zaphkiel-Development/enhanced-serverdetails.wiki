@@ -1,3 +1,5 @@
+**⚠️ Attention: En raison de contraintes de temps, je ne suis plus en mesure d'assurer la mise à jour régulière ni le support technique pour mes addons. Ils restent disponibles à la vente, mais sachez qu'ils sont fournis en l'état, sans garantie de compatibilité future ou d'assistance technique. Merci de votre compréhension.**
+
 # Étapes de pré-installation
 
 Une fois que vous avez fait cela, vous devez mettre en ligne le contenu dans votre dossier **pterodactyl** (_selon le nom que vous lui avez donné_).
